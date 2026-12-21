@@ -19,8 +19,8 @@
 ### About
 
 - Pursuing **B.Tech in Computer Science (Data Science)** at **SVKM's NMIMS** (Class of 2028)
-- Engineering **multi-agent MCP workflows**, **real-time streaming anomaly pipelines**, **interactive analytics dashboards**, and **full-stack applications**
-- Focused on clean backend architecture, measurable reliability, and data-driven UIs
+- Focused on **exploratory data analysis (EDA)**, **KPI reporting**, **interactive Power BI dashboards**, **SQL data modeling**, and **real-time anomaly analytics**
+- Turning multi-source operational and sales datasets into clear executive visuals and predictive insights
 
 ---
 
@@ -44,33 +44,32 @@
 
 ---
 
-### Featured Systems & Projects
+### Featured Analytics & Data Projects
 
-| Project | Domain | Architecture & Highlights |
+| Project | Domain | Insights & Architecture |
 | :--- | :--- | :--- |
-| **[AgentFlow-MCP](https://github.com/priyanshipanja/AgentFlow-MCP)** | Agentic AI & Orchestration | Multi-agent workflow engine with human-in-the-loop checkpoints and Model Context Protocol (MCP) tooling |
-| **[StreamPulse-Anomaly-Pipeline](https://github.com/priyanshipanja/StreamPulse-Anomaly-Pipeline)** | Streaming Data & ML | Real-time telemetry ingestion, 30s sliding window rollups, and live anomaly detection over Server-Sent Events |
-| **[PowerBI-Sales-Analysis-Dashboard](https://github.com/priyanshipanja/PowerBI-Sales-Analysis-Dashboard)** | Business Intelligence | End-to-end retail sales analysis and interactive Power BI-style executive dashboard |
-| **[PromptArmor-Security-Gateway](https://github.com/priyanshipanja/PromptArmor-Security-Gateway)** | AI Security | Guardrail proxy and prompt-injection inspection gateway for LLM endpoints |
-| **[SportVault](https://github.com/priyanshipanja/SportVault)** | Full-Stack Web | Equipment & venue reservation platform with Node.js, Express, MySQL, and role-based access control |
-| **[NMIMS-Virtual-Tour](https://github.com/priyanshipanja/NMIMS-Virtual-Tour)** | Interactive 3D | Campus exploration experience built in Unity & C# |
+| **[PowerBI-Sales-Analysis-Dashboard](https://github.com/priyanshipanja/PowerBI-Sales-Analysis-Dashboard)** | Business Intelligence | End-to-end retail & Zomato-themed sales analytics with KPI drill-downs, trend slicing, and executive visual storytelling |
+| **[StreamPulse-Anomaly-Pipeline](https://github.com/priyanshipanja/StreamPulse-Anomaly-Pipeline)** | Streaming Data Analytics | Real-time telemetry aggregation, 30s sliding window rollups, and statistical anomaly detection over live SSE streams |
+| **[employee-turnover-prediction](https://github.com/priyanshipanja/employee-turnover-prediction)** | Predictive Analytics & ML | Workforce attrition exploration, feature engineering, and classification modeling for retention insights |
+| **[devpulse-metric-hub](https://github.com/priyanshipanja/devpulse-metric-hub)** | Engineering Metrics & BI | Developer productivity telemetry aggregation and KPI tracking dashboard |
+| **[AgentFlow-MCP](https://github.com/priyanshipanja/AgentFlow-MCP)** | Automated Data Workflows | Multi-step workflow orchestration with human-in-the-loop review and structured tool pipelines |
+| **[SportVault](https://github.com/priyanshipanja/SportVault)** | Relational Data & Reporting | Normalized MySQL inventory/booking schema with role-based workflows and CSV reporting exports |
 
 ---
 
-### Core Stack
+### Analytics & Engineering Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-141418?style=flat-square&logo=python&logoColor=E23744" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-141418?style=flat-square&logo=openjdk&logoColor=E23744" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-141418?style=flat-square&logo=javascript&logoColor=E23744" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%23-141418?style=flat-square&logo=csharp&logoColor=E23744" alt="C#" />
-  <img src="https://img.shields.io/badge/FastAPI-141418?style=flat-square&logo=fastapi&logoColor=E23744" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-141418?style=flat-square&logo=flask&logoColor=E23744" alt="Flask" />
-  <img src="https://img.shields.io/badge/Node.js-141418?style=flat-square&logo=nodedotjs&logoColor=E23744" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Pandas-141418?style=flat-square&logo=pandas&logoColor=E23744" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-141418?style=flat-square&logo=numpy&logoColor=E23744" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-141418?style=flat-square&logo=scikitlearn&logoColor=E23744" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Power%20BI-141418?style=flat-square&logo=powerbi&logoColor=E23744" alt="Power BI" />
   <img src="https://img.shields.io/badge/MySQL-141418?style=flat-square&logo=mysql&logoColor=E23744" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQLite-141418?style=flat-square&logo=sqlite&logoColor=E23744" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Power%20BI-141418?style=flat-square&logo=powerbi&logoColor=E23744" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Android%20Studio-141418?style=flat-square&logo=androidstudio&logoColor=E23744" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/Unity-141418?style=flat-square&logo=unity&logoColor=E23744" alt="Unity" />
+  <img src="https://img.shields.io/badge/Jupyter-141418?style=flat-square&logo=jupyter&logoColor=E23744" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/FastAPI-141418?style=flat-square&logo=fastapi&logoColor=E23744" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-141418?style=flat-square&logo=flask&logoColor=E23744" alt="Flask" />
+  <img src="https://img.shields.io/badge/JavaScript-141418?style=flat-square&logo=javascript&logoColor=E23744" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Git-141418?style=flat-square&logo=git&logoColor=E23744" alt="Git" />
 </p>
