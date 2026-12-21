@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Priyanshi Panja — CS & Data Science" width="100%" />
+  <img src="./assets/banner-ds.svg" alt="Priyanshi Panja — Data Science & Data Analyst" width="100%" />
 </div>
 
 <p align="center">
@@ -19,8 +19,8 @@
 ### About
 
 - Pursuing **B.Tech in Computer Science (Data Science)** at **SVKM's NMIMS** (Class of 2028)
-- Focused on **exploratory data analysis (EDA)**, **KPI reporting**, **interactive Power BI dashboards**, **SQL data modeling**, and **real-time anomaly analytics**
-- Turning multi-source operational and sales datasets into clear executive visuals and predictive insights
+- Aspiring **Data Scientist & Data Analyst** focused on **exploratory data analysis (EDA)**, **statistical modeling**, **SQL querying**, and **interactive Power BI dashboards**
+- Transforming multi-source operational, sales, and workforce datasets into measurable KPIs and predictive insights
 
 ---
 
@@ -44,20 +44,18 @@
 
 ---
 
-### Featured Analytics & Data Projects
+### Featured Data Science & Analytics Projects
 
-| Project | Domain | Insights & Architecture |
+| Project | Domain | Insights & Techniques |
 | :--- | :--- | :--- |
-| **[PowerBI-Sales-Analysis-Dashboard](https://github.com/priyanshipanja/PowerBI-Sales-Analysis-Dashboard)** | Business Intelligence | End-to-end retail & Zomato-themed sales analytics with KPI drill-downs, trend slicing, and executive visual storytelling |
-| **[StreamPulse-Anomaly-Pipeline](https://github.com/priyanshipanja/StreamPulse-Anomaly-Pipeline)** | Streaming Data Analytics | Real-time telemetry aggregation, 30s sliding window rollups, and statistical anomaly detection over live SSE streams |
-| **[employee-turnover-prediction](https://github.com/priyanshipanja/employee-turnover-prediction)** | Predictive Analytics & ML | Workforce attrition exploration, feature engineering, and classification modeling for retention insights |
-| **[devpulse-metric-hub](https://github.com/priyanshipanja/devpulse-metric-hub)** | Engineering Metrics & BI | Developer productivity telemetry aggregation and KPI tracking dashboard |
-| **[AgentFlow-MCP](https://github.com/priyanshipanja/AgentFlow-MCP)** | Automated Data Workflows | Multi-step workflow orchestration with human-in-the-loop review and structured tool pipelines |
-| **[SportVault](https://github.com/priyanshipanja/SportVault)** | Relational Data & Reporting | Normalized MySQL inventory/booking schema with role-based workflows and CSV reporting exports |
+| **[PowerBI-Sales-Analysis-Dashboard](https://github.com/priyanshipanja/PowerBI-Sales-Analysis-Dashboard)** | Business Intelligence & Sales Analytics | End-to-end retail & Zomato-themed sales analysis with KPI drill-downs, revenue segmentation, and executive visual storytelling |
+| **[StreamPulse-Anomaly-Pipeline](https://github.com/priyanshipanja/StreamPulse-Anomaly-Pipeline)** | Streaming Data & Anomaly Analytics | Real-time telemetry aggregation, 30s sliding window rollups, and statistical z-score anomaly detection |
+| **[employee-turnover-prediction](https://github.com/priyanshipanja/employee-turnover-prediction)** | Data Science & Machine Learning | Workforce attrition EDA, feature engineering, and supervised classification models for retention forecasting |
+| **[devpulse-metric-hub](https://github.com/priyanshipanja/devpulse-metric-hub)** | KPI Telemetry & Metric Analytics | Structured metric aggregation, trend analysis, and visual KPI reporting dashboard |
 
 ---
 
-### Analytics & Engineering Stack
+### Data Science & Analytics Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-141418?style=flat-square&logo=python&logoColor=E23744" alt="Python" />
@@ -68,8 +66,6 @@
   <img src="https://img.shields.io/badge/MySQL-141418?style=flat-square&logo=mysql&logoColor=E23744" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQLite-141418?style=flat-square&logo=sqlite&logoColor=E23744" alt="SQLite" />
   <img src="https://img.shields.io/badge/Jupyter-141418?style=flat-square&logo=jupyter&logoColor=E23744" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/FastAPI-141418?style=flat-square&logo=fastapi&logoColor=E23744" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-141418?style=flat-square&logo=flask&logoColor=E23744" alt="Flask" />
-  <img src="https://img.shields.io/badge/JavaScript-141418?style=flat-square&logo=javascript&logoColor=E23744" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Plotly-141418?style=flat-square&logo=plotly&logoColor=E23744" alt="Plotly" />
   <img src="https://img.shields.io/badge/Git-141418?style=flat-square&logo=git&logoColor=E23744" alt="Git" />
 </p>
