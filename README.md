@@ -27,17 +27,17 @@
 ### Live Telemetry & Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshipanja&theme=github_dark" alt="Priyanshi Panja Contribution Timeline" width="760" />
+  <img src="./assets/contribution-timeline.svg" alt="Priyanshi Panja Contribution Timeline" width="780" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshipanja&show_icons=true&count_private=true&hide_rank=true&hide=prs,issues,contribs&bg_color=35,0E0E12,1C1419&title_color=F2B705&icon_color=E23744&text_color=F3F4F6&border_color=2D2D35&border_radius=14&ring_color=F2B705&custom_title=GitHub%20%26%20Data%20Metrics" alt="GitHub and Data Metrics" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshipanja&show_icons=true&count_private=true&hide_rank=true&hide=prs,issues,contribs&bg_color=35,0E0E12,1C1419&title_color=E23744&icon_color=E23744&text_color=E5E7EB&border_color=2D2D35&border_radius=14&ring_color=E23744&custom_title=GitHub%20%26%20Data%20Metrics" alt="GitHub and Data Metrics" height="175" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshipanja&layout=donut&bg_color=35,0E0E12,1C1419&title_color=F2B705&text_color=F3F4F6&border_color=2D2D35&border_radius=14&custom_title=Data%20Analytics%20Languages&exclude_repo=NMIMS-Virtual-Tour,Neon-Delivery,Coin-Collector,ChronoCraft-Game,nova16-fantasy-computer,GroceryApp,ToDoList,Greeting_App,Decision-Journal-App,CodeSnippetVault,SportVault" alt="Data Analytics Languages Donut" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshipanja&layout=donut&bg_color=35,0E0E12,1C1419&title_color=E23744&text_color=E5E7EB&border_color=2D2D35&border_radius=14&custom_title=Data%20Analytics%20Languages&exclude_repo=NMIMS-Virtual-Tour,Neon-Delivery,Coin-Collector,ChronoCraft-Game,nova16-fantasy-computer,GroceryApp,ToDoList,Greeting_App,Decision-Journal-App,CodeSnippetVault,SportVault" alt="Data Analytics Languages Donut" height="175" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=priyanshipanja&background=35,0E0E12,1C1419&border=2D2D35&stroke=2D2D35&ring=F2B705&fire=E23744&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F2B705&sideLabels=D1D5DB&dates=9CA3AF&border_radius=14&timezone=Asia%2FKolkata" alt="Priyanshi Panja GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=priyanshipanja&background=35,0E0E12,1C1419&border=2D2D35&stroke=2D2D35&ring=E23744&fire=E23744&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E23744&sideLabels=9CA3AF&dates=9CA3AF&border_radius=14&timezone=Asia%2FKolkata" alt="Priyanshi Panja GitHub Streak" />
 </p>
 
 ---
