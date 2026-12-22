@@ -26,21 +26,19 @@
 
 ### Live Telemetry & Activity
 
-<table align="center">
-  <tr>
-    <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=priyanshipanja&show_icons=true&count_private=true&bg_color=141418&title_color=E23744&icon_color=E23744&text_color=E5E7EB&border_color=2D2D35&border_radius=12&ring_color=E23744" alt="Priyanshi Panja GitHub Stats" height="175" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshipanja&layout=compact&bg_color=141418&title_color=E23744&text_color=E5E7EB&border_color=2D2D35&border_radius=12" alt="Top Languages" height="175" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://streak-stats.demolab.com?user=priyanshipanja&background=141418&border=2D2D35&stroke=2D2D35&ring=E23744&fire=E23744&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E23744&sideLabels=9CA3AF&dates=9CA3AF&border_radius=12&timezone=Asia%2FKolkata" alt="Priyanshi Panja GitHub Streak" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshipanja&theme=github_dark" alt="Priyanshi Panja Contribution Timeline" width="760" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshipanja&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide=prs,issues,contribs&bg_color=35,0E0E12,1C1419&title_color=F2B705&icon_color=E23744&text_color=F3F4F6&border_color=2D2D35&border_radius=14&custom_title=Data%20%26%20Code%20Metrics" alt="Data and Code Metrics" height="175" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshipanja&layout=donut&bg_color=35,0E0E12,1C1419&title_color=F2B705&text_color=F3F4F6&border_color=2D2D35&border_radius=14&custom_title=Data%20Analytics%20Languages&exclude_repo=NMIMS-Virtual-Tour,Neon-Delivery,Coin-Collector,ChronoCraft-Game,nova16-fantasy-computer,GroceryApp,ToDoList,Greeting_App,Decision-Journal-App,CodeSnippetVault,SportVault" alt="Data Analytics Languages Donut" height="175" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=priyanshipanja&background=35,0E0E12,1C1419&border=2D2D35&stroke=2D2D35&ring=F2B705&fire=E23744&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F2B705&sideLabels=D1D5DB&dates=9CA3AF&border_radius=14&timezone=Asia%2FKolkata" alt="Priyanshi Panja GitHub Streak" />
+</p>
 
 ---
 
@@ -48,6 +46,7 @@
 
 | Project | Domain | Insights & Techniques |
 | :--- | :--- | :--- |
+| **[PowerBI-HR-Analytics-Dashboard](https://github.com/priyanshipanja/PowerBI-HR-Analytics-Dashboard)** | People Analytics & Power BI | Kaggle IBM HR Attrition (`1,470` records) star schema, 16 DAX measures, and Amber-Gold 5-swimlane executive dashboard |
 | **[PowerBI-Sales-Analysis-Dashboard](https://github.com/priyanshipanja/PowerBI-Sales-Analysis-Dashboard)** | Business Intelligence & Sales Analytics | End-to-end retail & Zomato-themed sales analysis with KPI drill-downs, revenue segmentation, and executive visual storytelling |
 | **[StreamPulse-Anomaly-Pipeline](https://github.com/priyanshipanja/StreamPulse-Anomaly-Pipeline)** | Streaming Data & Anomaly Analytics | Real-time telemetry aggregation, 30s sliding window rollups, and statistical z-score anomaly detection |
 | **[employee-turnover-prediction](https://github.com/priyanshipanja/employee-turnover-prediction)** | Data Science & Machine Learning | Workforce attrition EDA, feature engineering, and supervised classification models for retention forecasting |
