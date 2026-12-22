@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshipanja&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide=prs,issues,contribs&bg_color=35,0E0E12,1C1419&title_color=F2B705&icon_color=E23744&text_color=F3F4F6&border_color=2D2D35&border_radius=14&custom_title=Data%20%26%20Code%20Metrics" alt="Data and Code Metrics" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshipanja&show_icons=true&count_private=true&hide_rank=true&hide=prs,issues,contribs&bg_color=35,0E0E12,1C1419&title_color=F2B705&icon_color=E23744&text_color=F3F4F6&border_color=2D2D35&border_radius=14&ring_color=F2B705&custom_title=GitHub%20%26%20Data%20Metrics" alt="GitHub and Data Metrics" height="175" />
   &nbsp;&nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshipanja&layout=donut&bg_color=35,0E0E12,1C1419&title_color=F2B705&text_color=F3F4F6&border_color=2D2D35&border_radius=14&custom_title=Data%20Analytics%20Languages&exclude_repo=NMIMS-Virtual-Tour,Neon-Delivery,Coin-Collector,ChronoCraft-Game,nova16-fantasy-computer,GroceryApp,ToDoList,Greeting_App,Decision-Journal-App,CodeSnippetVault,SportVault" alt="Data Analytics Languages Donut" height="175" />
 </p>
